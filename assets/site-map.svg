@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" role="img" aria-label="Site map: index.html links to biology-course.html and science-course.html, and both link back to index.html">
+  <rect width="960" height="430" fill="#08080B"/>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+    <text x="40" y="52" fill="#F2F2F5" font-size="19" font-weight="700">Site map</text>
+    <text x="40" y="76" fill="#7E7E8A" font-size="12.5">Three static pages, plain links, no router</text>
+
+    <rect x="330" y="104" width="300" height="72" rx="12" fill="#141420" stroke="#6C5CE7" stroke-width="1.5"/>
+    <text x="480" y="134" fill="#FFFFFF" font-size="14.5" font-weight="700" text-anchor="middle">index.html</text>
+    <text x="480" y="156" fill="#9A9AA8" font-size="11.5" text-anchor="middle">landing, stage chooser, features, contact</text>
+
+    <path d="M480 176 V 214" stroke="#3A3A4A" stroke-width="1.5" fill="none"/>
+    <path d="M260 214 H 700" stroke="#3A3A4A" stroke-width="1.5" fill="none"/>
+    <path d="M260 214 V 252" stroke="#3A3A4A" stroke-width="1.5" fill="none"/>
+    <path d="M700 214 V 252" stroke="#3A3A4A" stroke-width="1.5" fill="none"/>
+    <path d="M260 258 l -5 -8 h 10 z" fill="#3A3A4A"/>
+    <path d="M700 258 l -5 -8 h 10 z" fill="#3A3A4A"/>
+
+    <rect x="110" y="258" width="300" height="86" rx="12" fill="#12121A" stroke="#00B894" stroke-width="1.5"/>
+    <text x="260" y="288" fill="#FFFFFF" font-size="14" font-weight="700" text-anchor="middle">biology-course.html</text>
+    <text x="260" y="309" fill="#9A9AA8" font-size="11.5" text-anchor="middle">lessons, materials, instructor</text>
+    <text x="260" y="328" fill="#5F5F6E" font-size="10.5" text-anchor="middle">links back to index.html</text>
+
+    <rect x="550" y="258" width="300" height="86" rx="12" fill="#12121A" stroke="#0984E3" stroke-width="1.5"/>
+    <text x="700" y="288" fill="#FFFFFF" font-size="14" font-weight="700" text-anchor="middle">science-course.html</text>
+    <text x="700" y="309" fill="#9A9AA8" font-size="11.5" text-anchor="middle">lessons, materials, instructor</text>
+    <text x="700" y="328" fill="#5F5F6E" font-size="10.5" text-anchor="middle">links back to index.html</text>
+
+    <text x="40" y="396" fill="#5F5F6E" font-size="11">Shared images: teacher.jpg, mr.ebrahem.jpg</text>
+    <text x="920" y="396" fill="#5F5F6E" font-size="11" text-anchor="end">each page is one self-contained HTML file</text>
+  </g>
+</svg>
